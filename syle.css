@@ -1,0 +1,155 @@
+:root {
+  --latar: #f3f6fb;
+  --putih: #ffffff;
+  --teks: #172554;
+  --aksen: #1d4ed8;
+  --sorot: #facc15;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Trebuchet MS", "Segoe UI", sans-serif;
+  background: var(--latar);
+  color: var(--teks);
+  line-height: 1.6;
+}
+
+header {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 16px 8%;
+  background: var(--putih);
+  border-bottom: 4px solid var(--sorot);
+}
+
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+header a {
+  color: var(--teks);
+  text-decoration: none;
+}
+header a:hover {
+  color: var(--aksen);
+  text-decoration: underline;
+}
+.logo {
+  font-weight: bold;
+}
+
+section {
+  padding: 72px 8%;
+  scroll-margin-top: 70px;
+}
+section:nth-child(even) {
+  background: var(--putih);
+}
+
+h1 {
+  font-size: clamp(2.2rem, 6vw, 4rem);
+  line-height: 1.15;
+}
+h2 {
+  font-size: 1.9rem;
+  margin-bottom: 20px;
+}
+p {
+  max-width: 60ch;
+}
+
+#beranda {
+  min-height: 75vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 20px;
+  background: var(--aksen);
+  color: var(--putih);
+}
+
+.tombol {
+  display: inline-block;
+  padding: 12px 24px;
+  background: var(--sorot);
+  color: var(--teks);
+  border: 0;
+  border-radius: 6px;
+  font: inherit;
+  font-weight: bold;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.keahlian {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  list-style: none;
+}
+.keahlian li {
+  padding: 10px 22px;
+  border: 2px solid var(--aksen);
+  border-radius: 30px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 20px;
+}
+
+article {
+  padding: 24px;
+  background: var(--putih);
+  border-top: 6px solid var(--aksen);
+  border-radius: 8px;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  max-width: 480px;
+}
+
+input,
+textarea {
+  padding: 10px;
+  border: 1px solid #94a3b8;
+  border-radius: 6px;
+  font: inherit;
+}
+
+form .tombol {
+  align-self: flex-start;
+  margin-top: 8px;
+}
+
+footer {
+  padding: 24px;
+  text-align: center;
+  background: var(--teks);
+  color: var(--putih);
+}
+
+@media (min-width: 700px) {
+  header {
+    position: sticky;
+    top: 0;
+  }
+}
