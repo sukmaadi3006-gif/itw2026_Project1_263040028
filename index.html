@@ -3,16 +3,25 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link
       rel="stylesheet"
       href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
     />
-    <title>Portofolio</title>
+    <title>Portofolio Sukma Adillaksana</title>
     <link rel="stylesheet" href="style.css" />
   </head>
   <body>
-    <header>
-      <nav>
+    <header class="navbar">
+      <input type="checkbox" id="menu-toggle" />
+
+      <label for="menu-toggle" class="hamburger">
+        <span></span>
+        <span></span>
+        <span></span>
+      </label>
+
+      <nav class="nav-menu">
         <a href="#home">Home</a>
         <a href="#about">About</a>
         <a href="#skills">Skills</a>
@@ -20,7 +29,6 @@
         <a href="#contact">Contact</a>
       </nav>
     </header>
-
     <main>
       <!-- 1. HOME -->
       <section id="home">
@@ -28,99 +36,115 @@
           <h1>HI, I'M SUKMA ADILLAKSANA</h1>
           <h2>WELCOME TO MY PORTFOLIO</h2>
         </div>
-          <div class="social-icons">
-            <div>
-              <a href="#" aria-label="Instagram"
-                ><i class="fa-brands fa-instagram"></i
-              ></a>
-              <a href="#" aria-label="GitHub"
-                ><i class="fa-brands fa-github"></i
-              ></a>
-              <a href="#" aria-label="LinkedIn"
-                ><i class="fa-brands fa-linkedin"></i
-              ></a>
-              <a href="#" aria-label="X"
-                ><i class="fa-brands fa-x-twitter"></i
-              ></a>
-            </div>
-            <a href="#contact" class="btn">Contact Me</a>
-          </div>
+
+        <div class="btn-wrapper">
+          <a href="#contact" class="btn">Contact Me</a>
         </div>
       </section>
 
-     <br>
-
-      <!--ABOUT-->
+      <!--2. ABOUT-->
       <section id="about">
         <div class="about-img">
           <img
             src="assets/img/fotosayaaa.jpeg"
             alt="Foto profil Sukma Adillaksana"
             class="about-image"
-            />
+          />
         </div>
         <div class="about-description">
-          <h2 id="about-heading">Tentang Saya</h2>
+          <h2>TENTANG SAYA</h2>
           <p>
-            Halo! Saya <strong>Sukma Adillaksana</strong>, Saya merupakan mahasiswa aktif Program Studi Teknik Informatika di Universitas Pasundan yang memiliki minat besar dalam pengembangan perangkat lunak dan rekayasa sistem informasi. Selama masa studi, saya terbiasa menerapkan logika pemrograman dan analisis sistem untuk membangun aplikasi web maupun seluler yang fungsional, efisien, serta berorientasi pada kenyamanan pengguna.
+            Halo! Saya <strong>Sukma Adillaksana</strong>, Saya merupakan
+            mahasiswa aktif Program Studi Teknik Informatika di Universitas
+            Pasundan yang memiliki minat besar dalam pengembangan perangkat
+            lunak dan rekayasa sistem informasi. Selama masa studi, saya
+            terbiasa menerapkan logika pemrograman dan analisis sistem untuk
+            membangun aplikasi web maupun seluler yang fungsional, efisien,
+            serta berorientasi pada kenyamanan pengguna.
           </p>
           <p>
-            Portofolio ini mendokumentasikan berbagai proyek akademik, eksplorasi kode mandiri, hingga hasil kerja sama tim yang telah saya selesaikan. Dengan kemampuan analitis yang kuat serta semangat untuk terus mempelajari teknologi baru, saya siap berkontribusi secara nyata dalam menciptakan solusi digital yang inovatif dan berdampak.
+            Portofolio ini mendokumentasikan berbagai proyek akademik,
+            eksplorasi kode mandiri, hingga hasil kerja sama tim yang telah saya
+            selesaikan. Dengan kemampuan analitis yang kuat serta semangat untuk
+            terus mempelajari teknologi baru, saya siap berkontribusi secara
+            nyata dalam menciptakan solusi digital yang inovatif dan berdampak.
           </p>
         </div>
       </section>
 
-      <br>
-
-      <!--SKILLS-->
+      <!--3. SKILLS-->
       <section id="skills">
-  <div class="container-skills">
-    <header class="skills-header">
-      <h2 id="skills-heading">Keahlian</h2>
-      <p>Berikut adalah beberapa keahlian yang telah saya kuasai.</p>
-    </header>
-    <div class="skills-grid">
-      <div class="skill-item">
-        <i class="fa-brands fa-html5"></i>
-        <h3>HTML</h3>
-        <p>Mahir dalam struktur dan semantik HTML untuk membangun halaman web yang terstruktur.</p>
-      </div>
-      <div class="skill-item">
-        <i class="fa-brands fa-css3-alt"></i>
-        <h3>CSS</h3>
-        <p>Menguasai CSS untuk desain responsif, animasi, dan tata letak yang menarik.</p>
-      </div>
-    </div>
-  </div>
-</section>
+        <div class="container-skills">
+          <header class="skills-header">
+            <h2 id="skills-heading">KEAHLIAN</h2>
+          </header>
+          <div class="skills-grid">
+            <div class="skill-item">
+              <i class="fa-brands fa-html5"></i>
+              <h3>HTML</h3>
+              <p>
+                Mahir dalam struktur dan semantik HTML untuk membangun halaman
+                web yang terstruktur.
+              </p>
+            </div>
+            <div class="skill-item">
+              <i class="fa-brands fa-css3-alt"></i>
+              <h3>CSS</h3>
+              <p>
+                Menguasai CSS untuk desain responsif, animasi, dan tata letak
+                yang menarik.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
 
-<br>
+      <!--4. PROJECTS-->
+      <section id="projects">
+        <div class="container-projects">
+          <header class="projects-header">
+            <h2 id="projects-heading">Proyek</h2>
+            <p>Berikut adalah beberapa proyek yang telah saya kerjakan.</p>
+          </header>
+          <div class="projects-grid">
+            <div class="project-item">
+              <img src="assets/img/project1.png" alt="Project 1" />
+              <h3>Proyek 1</h3>
+              <p>Deskripsi singkat tentang proyek pertama.</p>
+            </div>
+            <div class="project-item">
+              <img src="assets/img/project2.png" alt="Project 2" />
+              <h3>Proyek 2</h3>
+              <p>Deskripsi singkat tentang proyek kedua.</p>
+            </div>
+            <div class="project-item">
+              <img src="assets/img/project3.png" alt="Project 3" />
+              <h3>Proyek 3</h3>
+              <p>Deskripsi singkat tentang proyek ketiga.</p>
+            </div>
+          </div>
+        </div>
+      </section>
 
-<section id="projects">
-  <div class="container-projects">
-    <header class="projects-header">
-      <h2 id="projects-heading">Proyek</h2>
-      <p>Berikut adalah beberapa proyek yang telah saya kerjakan.</p>
-    </header>
-    <div class="projects-grid">
-      <div class="project-item">
-        <img src="assets/img/project1.png" alt="Project 1" />
-        <h3>Proyek 1</h3>
-        <p>Deskripsi singkat tentang proyek pertama.</p>
-      </div>
-      <div class="project-item">
-        <img src="assets/img/project2.png" alt="Project 2" />
-        <h3>Proyek 2</h3>
-        <p>Deskripsi singkat tentang proyek kedua.</p>
-      </div>
-      <div class="project-item">
-        <img src="assets/img/project3.png" alt="Project 3" />
-        <h3>Proyek 3</h3>
-        <p>Deskripsi singkat tentang proyek ketiga.</p>
-      </div>
-    </div>
-  </div>
-</section>
+      <!--5. CONTACT-->
+      <section id="contact">
+        <div class="container-contact">
+          <header class="contact-header">
+            <h2 id="contact-heading">Kontak</h2>
+            <p>Hubungi saya untuk informasi lebih lanjut.</p>
+          </header>
+          <div class="contact-info">
+            <p>
+              <i class="fa-solid fa-envelope"></i>
+              Email: sukmaadi3006@gmail.com
+            </p>
+            <p>
+              <i class="fa-solid fa-phone"></i>
+              Telepon: +62 813 9803 6882
+            </p>
+          </div>
+        </div>
+      </section>
     </main>
   </body>
 </html>
