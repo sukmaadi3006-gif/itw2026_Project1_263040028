@@ -15,6 +15,9 @@ body {
 }
 
 /* NAVIGATION */
+header {
+  z-index: 1;
+}
 .navbar {
   background-color: #52366f;
   padding: 15px 50px;
