@@ -6,6 +6,10 @@
   box-sizing: border-box;
 }
 
+html {
+  background-color: #4b3364;
+}
+
 body {
   font-family: Inter, arial, sans-serif;
   background: linear-gradient(135deg, #1d356d, #52366f);
@@ -112,7 +116,7 @@ header {
     margin-left: 0;
   }
 
-  /* menunya muncul saat hamburger diklik */
+  /* menunya muncul kalo hamburger diklik */
   .navbar #menu-toggle:checked ~ .nav-menu {
     display: flex;
   }
@@ -280,7 +284,6 @@ header {
   box-sizing: border-box;
 }
 
-/* Judul */
 .skills-header {
   text-align: center;
   margin-bottom: 40px;
@@ -290,16 +293,6 @@ header {
   margin: 0 0 8px;
   font-size: clamp(2rem, 5vw, 2.75rem);
   letter-spacing: -0.02em;
-}
-
-.skills-header h2::after {
-  content: "";
-  display: block;
-  width: 64px;
-  height: 5px;
-  margin: 12px auto 0;
-  border-radius: 99px;
-  background: var(--aksen);
 }
 
 .skills-header p {
@@ -326,7 +319,7 @@ header {
     box-shadow 0.25s ease;
 }
 
-/* warna identitas HTML dan CSS */
+/* warna logo HTML dan CSS */
 .skill-item:nth-child(1) {
   --warna: #e34f26;
 }
@@ -360,7 +353,7 @@ header {
   color: var(--teks-lembut);
 }
 
-/* Layar kecil */
+/* responsif */
 @media (max-width: 600px) {
   .container-skills {
     padding: 40px 16px;
@@ -368,7 +361,6 @@ header {
   }
 }
 
-/* Untuk pengguna yang mengurangi animasi */
 @media (prefers-reduced-motion: reduce) {
   .skill-item,
   .skill-item i {
@@ -390,6 +382,7 @@ header {
   border: 2px solid #dde3ee;
   box-shadow: 13px 14px 34px rgba(99, 102, 241, 0.35);
   margin: 70px auto;
+  font-family: "Segoe UI", system-ui, sans-serif;
 }
 
 .container-projects {
@@ -403,22 +396,9 @@ header {
 }
 
 .projects-header h2 {
-  position: relative;
-  display: inline-block;
-  font-size: 2.2rem;
-  font-weight: 700;
-  color: #dde3ee;
-  margin-bottom: 20px;
-}
-
-.projects-header h2::after {
-  content: "";
-  display: block;
-  width: 60%;
-  height: 4px;
-  margin: 10px auto 0;
-  border-radius: 2px;
-  background: linear-gradient(90deg, #6366f1, #ec4899);
+  margin: 0 0 8px;
+  font-size: clamp(2rem, 5vw, 2.75rem);
+  letter-spacing: -0.02em;
 }
 
 .projects-header p {
@@ -496,3 +476,105 @@ header {
 }
 
 /* 5.CONTACT */
+#contact {
+  padding: 80px 20px;
+  background: #86396e;
+  box-sizing: border-box;
+  border-radius: 30px;
+  border: 2px solid #dde3ee;
+  box-shadow: 13px 14px 34px rgba(99, 102, 241, 0.35);
+  margin: 70px auto;
+  font-family: "Segoe UI", system-ui, sans-serif;
+}
+
+.container-contact {
+  max-width: 48rem;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.contac-heading {
+  margin-bottom: 2.5rem;
+}
+
+.contac-heading h2 {
+  margin: 0 0 8px;
+  font-size: clamp(2rem, 5vw, 2.75rem);
+  letter-spacing: -0.02em;
+}
+
+.contac-heading p {
+  font-size: 1.05rem;
+  color: #dde3ee;
+  max-width: 550px;
+  margin: 0 auto;
+  line-height: 1.6;
+}
+
+.contact-info {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr));
+  gap: 1.25rem;
+  margin-top: 20px;
+}
+
+.contact-info p {
+  border: 2px solid #dde3ee;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin: 0;
+  padding: 1.25rem;
+  border-radius: 1rem;
+  text-align: left;
+  overflow-wrap: anywhere;
+  transition:
+    transform 0.25s,
+    box-shadow 0.25s;
+}
+
+.contact-info p:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.3);
+}
+
+.contact-info i {
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  width: 3rem;
+  height: 3rem;
+  border-radius: 0.75rem;
+  font-size: 1.35rem;
+}
+
+/* responsif */
+@media (max-width: 400px) {
+  .contact-info p {
+    flex-direction: column;
+    text-align: center;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .contact-info p {
+    transition: none;
+  }
+
+  .contact-info p:hover {
+    transform: none;
+  }
+}
+
+/* FOOTER */
+footer {
+  text-align: center;
+  padding: 30px;
+  background-color: #4b3364;
+  color: #dde3ee;
+  margin-top: 50px;
+}
+
+footer p {
+  margin-bottom: 10px;
+}
