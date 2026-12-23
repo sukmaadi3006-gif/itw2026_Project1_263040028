@@ -61,15 +61,15 @@ header {
   width: 100%;
 }
 
-/* Sembunyikan checkbox */
+/* nyembunyiin checkbox */
 #menu-toggle {
   display: none;
 }
 
-/* Label hamburger: disembunyikan di desktop */
+/* label hamburger: disembunyiin di desktop */
 .navbar .hamburger {
   display: none;
-  float: right; /* posisi di kanan */
+  float: right;
   width: 28px;
   height: 20px;
   flex-direction: column;
@@ -88,7 +88,7 @@ header {
     opacity 0.3s;
 }
 
-/* Tampilan HP / tablet */
+/* responsif */
 @media (max-width: 768px) {
   .navbar {
     padding: 15px 20px;
@@ -112,12 +112,12 @@ header {
     margin-left: 0;
   }
 
-  /* Menu muncul saat hamburger diklik */
+  /* menunya muncul saat hamburger diklik */
   .navbar #menu-toggle:checked ~ .nav-menu {
     display: flex;
   }
 
-  /* Animasi hamburger menjadi X */
+  /* animasi hamburgernya jadi X */
   #menu-toggle:checked + .hamburger span:nth-child(1) {
     transform: translateY(8.5px) rotate(45deg);
   }
@@ -236,19 +236,32 @@ header {
   }
 
   .about-description {
-    text-align: center;
+    text-align: justify;
     padding: 40px 44px;
     background: #86396e;
-    color: #1d356d;
+    color: #dde3ee;
     font-family:
       "Segoe UI",
       system-ui,
       -apple-system,
       sans-serif;
   }
+
+  .about-description h2 {
+    text-align: center;
+  }
 }
 
-/* 3.SKILS */
+/* 3.SKILLS */
+#skills {
+  padding: 20px;
+  background: #86396e;
+  box-sizing: border-box;
+  border-radius: 30px;
+  border: 2px solid #dde3ee;
+  box-shadow: 13px 14px 34px rgba(99, 102, 241, 0.35);
+  margin: 70px auto;
+}
 
 .container-skills {
   box-sizing: border-box;
@@ -294,14 +307,12 @@ header {
   color: var(--teks-lembut);
 }
 
-/* Susunan kartu */
 .skills-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
   gap: 24px;
 }
 
-/* Kartu */
 .skill-item {
   --warna: var(--aksen);
   padding: 32px 24px;
@@ -315,7 +326,7 @@ header {
     box-shadow 0.25s ease;
 }
 
-/* Warna sesuai identitas HTML dan CSS */
+/* warna identitas HTML dan CSS */
 .skill-item:nth-child(1) {
   --warna: #e34f26;
 }
@@ -369,3 +380,119 @@ header {
     transform: none;
   }
 }
+
+/* 4.PROJECTS */
+#projects {
+  padding: 80px 20px;
+  background: #86396e;
+  box-sizing: border-box;
+  border-radius: 30px;
+  border: 2px solid #dde3ee;
+  box-shadow: 13px 14px 34px rgba(99, 102, 241, 0.35);
+  margin: 70px auto;
+}
+
+.container-projects {
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.projects-header {
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.projects-header h2 {
+  position: relative;
+  display: inline-block;
+  font-size: 2.2rem;
+  font-weight: 700;
+  color: #dde3ee;
+  margin-bottom: 20px;
+}
+
+.projects-header h2::after {
+  content: "";
+  display: block;
+  width: 60%;
+  height: 4px;
+  margin: 10px auto 0;
+  border-radius: 2px;
+  background: linear-gradient(90deg, #6366f1, #ec4899);
+}
+
+.projects-header p {
+  font-size: 1.05rem;
+  color: #dde3ee;
+  max-width: 550px;
+  margin: 0 auto;
+  line-height: 1.6;
+}
+
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 30px;
+}
+
+.project-item {
+  background: #ffffff;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.project-item:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 15px 35px rgba(99, 102, 241, 0.25);
+}
+
+.project-item img {
+  display: block;
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.project-item:hover img {
+  transform: scale(1.08);
+}
+
+.project-item h3 {
+  font-size: 1.25rem;
+  color: #1f2937;
+  margin: 20px 20px 8px;
+  transition: color 0.3s ease;
+}
+
+.project-item:hover h3 {
+  color: #6366f1;
+}
+
+.project-item p {
+  font-size: 0.95rem;
+  color: #6b7280;
+  line-height: 1.6;
+  margin: 0 20px 24px;
+}
+
+/* responsif */
+@media (max-width: 600px) {
+  #projects {
+    padding: 60px 15px;
+  }
+
+  .projects-header h2 {
+    font-size: 1.8rem;
+  }
+
+  .project-item img {
+    height: 180px;
+  }
+}
+
+/* 5.CONTACT */
